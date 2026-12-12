@@ -1,0 +1,77 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run clinic site",
+			"type": "shell",
+			"command": "& cmd /c 'cd /d \"C:\\Users\\hp\\Desktop\\clinique-el-hikma\" && npm exec pnpm install --frozen-lockfile && npm exec pnpm dev -- --hostname 0.0.0.0 --port 3000'",
+			"args": [],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Check site",
+			"type": "shell",
+			"command": "curl.exe -I http://localhost:3000",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Install deps",
+			"type": "shell",
+			"command": "& cmd /c 'cd /d \"C:\\Users\\hp\\Desktop\\clinique-el-hikma\" && pnpm install --frozen-lockfile'",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Check pnpm via npm",
+			"type": "shell",
+			"command": "& cmd /c 'cd /d \"C:\\Users\\hp\\Desktop\\clinique-el-hikma\" && npm exec pnpm --version'",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Check site after delay",
+			"type": "shell",
+			"command": "& cmd /c 'timeout /t 20 && curl.exe -I http://localhost:3000'",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Install with npx pnpm",
+			"type": "shell",
+			"command": "& cmd /c 'cd /d \"C:\\Users\\hp\\Desktop\\clinique-el-hikma\" && npx pnpm install --frozen-lockfile'",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Install Node modules",
+			"type": "shell",
+			"command": "& cmd /c 'cd /d \"C:\\Users\\hp\\Desktop\\clinique-el-hikma\" && npm install'",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Check install result",
+			"type": "shell",
+			"command": "& cmd /c 'cd /d \"C:\\Users\\hp\\Desktop\\clinique-el-hikma\" && if exist node_modules (echo node_modules exists) else (echo node_modules missing)'",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		}
+	]
+}
