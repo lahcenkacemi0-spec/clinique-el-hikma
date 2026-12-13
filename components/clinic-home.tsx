@@ -49,6 +49,7 @@ const [formMessage, setFormMessage] = useState('')
 const [messageSuccess, setMessageSuccess] = useState(false)
  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
   e.preventDefault()
+  console.log("HANDLE SUBMIT WORKS")
   if (submitting) return
 
   setSubmitting(true)
